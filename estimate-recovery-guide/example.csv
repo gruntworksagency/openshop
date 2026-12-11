@@ -1,0 +1,17 @@
+date_sent,value,customer,last_contact,owner,next_action,next_action_date
+2026-12-07,1850,SYNTHETIC Customer 01,2026-12-07,Sample Estimator A,Call and ask what questions they have,2026-12-14
+2026-12-02,6400,SYNTHETIC Customer 02,2026-12-09,Sample Office Lead,Email the second option they asked for,2026-12-11
+2026-11-18,12200,SYNTHETIC Customer 03,2026-12-04,Sample Owner,Check where the financing stands,2026-12-18
+2026-10-27,4300,SYNTHETIC Customer 04,2026-11-06,Sample Estimator B,Contact before the spring season,2027-02-15
+2026-11-30,2750,SYNTHETIC Customer 05,2026-12-01,Sample Office Lead,Give our earliest start date and ask if it works,2026-12-15
+2026-12-01,980,SYNTHETIC Customer 06,2026-12-01,,,
+2026-11-20,7600,SYNTHETIC Customer 07,2026-11-24,Sample Estimator A,,
+2026-11-12,3150,SYNTHETIC Customer 08,2026-11-12,,,
+2026-11-05,15800,SYNTHETIC Customer 09,2026-11-16,Sample Owner,,
+2026-10-21,2200,SYNTHETIC Customer 10,2026-10-21,,,
+,5400,SYNTHETIC Customer 11,2026-11-25,Sample Estimator B,Look up when the estimate was sent,2026-12-14
+2026-11-09,890,SYNTHETIC Customer 12,,Sample Office Lead,Confirm the customer received the estimate,2026-12-11
+,4100,SYNTHETIC Customer 13,,,,
+2026-11-27,3600,SYNTHETIC Customer 14,2026-12-02,Sample Estimator A,Call and ask what questions they have,
+2026-11-16,2900,SYNTHETIC Customer 15,2026-11-23,Sample Estimator B,Call and ask what questions they have,2026-12-01
+2026-11-24,5200,SYNTHETIC Customer 16,2026-12-08,Sample Office Lead,Customer said no by phone. Move to the closed list,2026-12-14

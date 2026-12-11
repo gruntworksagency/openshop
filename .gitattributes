@@ -1,0 +1,2 @@
+# Keep the CSV files exactly as published. Never convert their line endings.
+*.csv -text
